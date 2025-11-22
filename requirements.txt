@@ -1,0 +1,6 @@
+# No external dependencies required for core functionality
+# The RAG engine is designed to work with your company's LLM API
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
